@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Nike Air Max 270",
+        "brand": "Nike",
+        "category": "shoes",
+        "price": 150,
+        "image": "https://picsum.photos/400/300?random=1",
+        "description": "Men's Running Shoes"
+    },
+    {
+        "id": 2,
+        "name": "Adidas Ultraboost 22",
+        "brand": "Adidas",
+        "category": "shoes",
+        "price": 180,
+        "image": "https://picsum.photos/400/300?random=2",
+        "description": "Women's Running Shoes"
+    },
+    {
+        "id": 3,
+        "name": "Nike Sportswear T-Shirt",
+        "brand": "Nike",
+        "category": "clothing",
+        "price": 35,
+        "image": "https://picsum.photos/400/300?random=3",
+        "description": "Men's Cotton T-Shirt"
+    },
+    {
+        "id": 4,
+        "name": "Adidas Essentials Hoodie",
+        "brand": "Adidas",
+        "category": "clothing",
+        "price": 65,
+        "image": "https://picsum.photos/400/300?random=4",
+        "description": "Unisex Fleece Hoodie"
+    }
+]
