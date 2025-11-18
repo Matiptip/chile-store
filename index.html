@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticker & Pin Shop</title>
+    <meta name="description" content="A collection of unique stickers and pins">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary': '#6D28D9',
+                        'secondary': '#EC4899',
+                        'accent': '#F59E0B',
+                        'dark': '#1F2937',
+                        'light': '#F9FAFB'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2">
+                    <h1 class="text-2xl font-bold text-gray-900">Sticker & Pin Shop</h1>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-purple-500 font-medium" onclick="handleNavigation(event)">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-500 font-medium" onclick="handleNavigation(event)">Stickers</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-500 font-medium" onclick="handleNavigation(event)">Pins</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-500 font-medium" onclick="handleNavigation(event)">Sale</a>
+                </nav>
+
+                <!-- Search and Cart -->
+                <div class="flex items-center space-x-4">
+                    <div class="relative">
+                        <input type="text" placeholder="Search products..." class="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                        <i class="fas fa-search absolute left-3 top-3 text-gray-400"></i>
+                    </div>
+                    <button class="relative p-2 text-gray-700 hover:text-primary">
+                        <i class="fas fa-shopping-cart text-xl"></i>
+                        <span class="absolute -top-1 -right-1 bg-secondary text-white rounded-full w-5 h-5 text-xs flex items-center justify-center">3</span>
+                    </button>
+                    <button class="p-2 text-gray-700 hover:text-primary">
+                        <i class="fas fa-user text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-r from-primary to-secondary text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">Express Yourself</h2>
+            <p class="text-xl mb-8">Unique Stickers & Pins</p>
+            <button class="bg-secondary hover:bg-pink-600 text-white px-8 py-3 rounded-lg font-semibold transition duration-300">
+                Shop Now
+            </button>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <main class="container mx-auto px-4 py-12">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Featured Products</h2>
+            <p class="text-gray-600">Discover our latest sticker and pin collections</p>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+            <!-- Products will be dynamically inserted here -->
+        </div>
+
+
+        <!-- Newsletter -->
+        <div class="bg-gray-100 rounded-lg p-8 text-center">
+            <h3 class="text-2xl font-bold mb-4">Stay Updated</h3>
+            <p class="text-gray-600 mb-6">Get the latest updates on new arrivals and exclusive offers</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <input type="email" placeholder="Enter your email" class="px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary flex-grow max-w-md">
+                <button class="bg-dark hover:bg-gray-800 text-white px-6 py-2 rounded-lg transition duration-300">
+                    Subscribe
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white mt-16">
+        <div class="container mx-auto px-4 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Sticker & Pin Shop</h4>
+                    <p class="text-gray-400">Your destination for unique stickers and pins.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Shop</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white" onclick="handleNavigation(event)">Stickers</a></li>
+                        <li><a href="#" class="hover:text-white" onclick="handleNavigation(event)">Pins</a></li>
+                        <li><a href="#" class="hover:text-white" onclick="handleNavigation(event)">Accessories</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Help</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white" onclick="handleNavigation(event)">Shipping</a></li>
+                        <li><a href="#" class="hover:text-white" onclick="handleNavigation(event)">Returns</a></li>
+                        <li><a href="#" class="hover:text-white" onclick="handleNavigation(event)">Size Guide</a></li>
+                        <li><a href="#" class="hover:text-white" onclick="handleNavigation(event)">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-tiktok text-xl"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Sticker & Pin Shop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Product data
+        const products = [
+            {
+                "id": 1,
+                "name": "Awesome Sticker",
+                "category": "Sticker",
+                "price": 5,
+                "image": "https://picsum.photos/400/300?random=5",
+                "description": "High-quality vinyl sticker"
+            },
+            {
+                "id": 2,
+                "name": "Cool Pin",
+                "category": "Pin",
+                "price": 10,
+                "image": "https://picsum.photos/400/300?random=6",
+                "description": "Enamel pin with vibrant colors"
+            },
+            {
+                "id": 3,
+                "name": "Sticker Pack",
+                "category": "Sticker",
+                "price": 20,
+                "image": "https://picsum.photos/400/300?random=7",
+                "description": "Pack of 5 awesome stickers"
+            },
+            {
+                "id": 4,
+                "name": "Another Pin",
+                "category": "Pin",
+                "price": 12,
+                "image": "https://picsum.photos/400/300?random=8",
+                "description": "A very cool pin"
+            }
+        ];
+
+        // Shopping cart
+        let cart = [];
+
+        // Navigation handler
+        function handleNavigation(event) {
+            event.preventDefault();
+            const linkText = event.target.textContent;
+            alert("Navigating to: " + linkText);
+        }
+
+        // Add to cart function
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (product) {
+                cart.push(product);
+                updateCartCount();
+                alert(product.name + " added to cart!");
+            }
+        }
+
+        // Update cart count
+        function updateCartCount() {
+            const cartCount = document.querySelector('.fa-shopping-cart').nextElementSibling;
+            cartCount.textContent = cart.length;
+        }
+
+        // Function to render products
+        function renderProducts() {
+            const productGrid = document.getElementById('product-grid');
+            productGrid.innerHTML = ''; // Clear existing products
+
+            products.forEach(product => {
+                const productCard = `
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition duration-300">
+                        <div class="relative">
+                            <img src="${product.image}" alt="${product.name}" class="w-full h-64 object-cover" loading="lazy">
+                            <span class="absolute top-2 left-2 ${product.category === 'Sticker' ? 'bg-secondary' : 'bg-primary'} text-white px-2 py-1 text-sm rounded">${product.category}</span>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-semibold text-lg mb-2">${product.name}</h3>
+                            <p class="text-gray-600 text-sm mb-3">${product.description}</p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-gray-900">$${product.price}</span>
+                                <button class="bg-dark hover:bg-gray-800 text-white px-4 py-2 rounded transition duration-300" onclick="addToCart(${product.id})">
+                                    Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                productGrid.innerHTML += productCard;
+            });
+        }
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProducts();
+        });
+
+        // Newsletter subscription
+        const newsletterForm = document.querySelector('input[type="email"]');
+        if (newsletterForm) {
+            newsletterForm.addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    const email = this.value;
+                    if (email && email.includes('@')) {
+                        alert("Thank you for subscribing with: " + email);
+                        this.value = "";
+                    } else {
+                        alert("Please enter a valid email address");
+                    }
+                }
+            });
+        }
+    </script>
+</body>
+</html>
